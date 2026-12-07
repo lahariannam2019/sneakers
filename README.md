@@ -127,30 +127,6 @@ sneakers/
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-- **Node.js**: v18.0.0 or higher ([Download Node.js](https://nodejs.org))
-- **Git**: Installed on your system
-
-### Installation & Launch
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/lahariannam2019/sneakers.git
-   cd sneakers
-   ```
-
-2. **Start the local server**:
-   ```bash
-   npm start
-   ```
-   *(Alternatively: `node server.js`)*
-
-3. **Open in your browser**:
-   Navigate to **[http://localhost:3000](http://localhost:3000)**.
-
----
 
 ## 🌐 Available Routes
 
